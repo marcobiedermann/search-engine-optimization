@@ -185,6 +185,7 @@ A helpful checklist / collection of Search Engine Optimization (SEO) tips and te
 - [SEO Snapshot](https://seosnapshot.dev) - Free SEO report with 100+ on-page checks and copy-paste fix code for every issue. No signup. 
 - [Screpy](https://screpy.com/) - Monitors Core Web Vitals and identifies technical SEO issues to help improve website performance.
 - [seo-geo-skill](https://github.com/asale-ai/seo-geo-skill) - Open-source agent skills that run a technical, content and schema audit from inside a coding agent, and also check whether AI answer engines can reach and cite the page. Single Rust binary, no Python.
+- [AutoSEO](https://github.com/codextde/autoseo) - Open-source, self-hosted SEO platform with AI visibility tracking (ChatGPT, Perplexity, Gemini, Google AI Overviews), keyword research, rank tracking and site audits.
 
 - [GEO Boost](https://geo-boost.makesall.cn) - AI Visibility & Agent Optimization Platform. Check if AI search engines (ChatGPT, Gemini, Perplexity) can find your brand with GEO/AEO scoring and actionable recommendations.
 ### Keywords
