@@ -183,6 +183,7 @@ A helpful checklist / collection of Search Engine Optimization (SEO) tips and te
 - [Lighthouse-MD](https://lighthouse-md.com/) - Turn a PageSpeed Insights audit into a structured CLAUDE.md fix brief for Claude Code, with failing audits, offenders, prescriptive fixes, and a do-not-regress list.
 - [Website Speed Comparison](https://landing-five-dusky-44.vercel.app/comparar-velocidad) - Free tool to compare your website's PageSpeed score vs. a competitor's using real Google PageSpeed Insights data. No signup required.
 - [SEO Snapshot](https://seosnapshot.dev) - Free SEO report with 100+ on-page checks and copy-paste fix code for every issue. No signup. 
+- [Screpy](https://screpy.com/) - Monitors Core Web Vitals and identifies technical SEO issues to help improve website performance.
 
 - [GEO Boost](https://geo-boost.makesall.cn) - AI Visibility & Agent Optimization Platform. Check if AI search engines (ChatGPT, Gemini, Perplexity) can find your brand with GEO/AEO scoring and actionable recommendations.
 ### Keywords
