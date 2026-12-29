@@ -163,6 +163,7 @@ A helpful checklist / collection of Search Engine Optimization (SEO) tips and te
 - [GEO/AEO Tracker](https://github.com/danishashko/geo-aeo-tracker) - Open-source, local-first AI visibility dashboard. Track brand mentions across ChatGPT, Perplexity, Gemini, Copilot, Google AI Overview, and Grok.
 
 ### Optimization
+- [Glittr](https://glittr.nl/) - Done-for-you SEO, GEO, and AEO blog service for Dutch businesses and web designers, plus a free public MCP server (`https://zichtbaar.glittr.nl/mcp`) for page SEO/GEO/AEO checks.
 
 - [Web.dev](https://web.dev/) - Get the web's modern capabilities on your own sites and apps with useful guidance and analysis from Web.dev. Whether you already have a website or you're just getting started, learn to build for the modern web at Web.dev.
 - [PageSpeed Insights](https://developers.google.com/speed/pagespeed/insights/) - Page Speed Insights measures the performance of a page for mobile devices and desktop devices.
