@@ -179,6 +179,7 @@ A helpful checklist / collection of Search Engine Optimization (SEO) tips and te
 - [PageGuard](https://pageguard.org) - Free website health scanner with SEO analysis, performance testing, accessibility audit, and AI-generated action plans.
 - [Core web vitals history checker](https://punits.dev/core-web-vitals-historical/) - Know if the core web vitals for a url or an origin have improved, degraded or remained stable for the last six months. 
 - [SEO for AI](https://getseoforai.com/) - Free AI-visibility checker for small businesses. Tells owners whether ChatGPT, Gemini, Perplexity, and Google AI Overviews recommend them, or which competitor is cited instead.
+- [SEO Textools](https://seo.textools.site) - Free SEO audit tool with 20+ checks covering technical SEO, content analysis, mobile-friendliness, performance, security, and structured data validation — no sign-up required.
 
 - [GEO Boost](https://geo-boost.makesall.cn) - AI Visibility & Agent Optimization Platform. Check if AI search engines (ChatGPT, Gemini, Perplexity) can find your brand with GEO/AEO scoring and actionable recommendations.
 ### Keywords
