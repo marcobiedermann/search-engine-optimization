@@ -40,6 +40,7 @@ A helpful checklist / collection of Search Engine Optimization (SEO) tips and te
 - [Localisation](https://support.google.com/webmasters/answer/62399) - Choose a country-specific domain, for better local search results.
 - [Subdomain or subfolder](https://www.youtube.com/watch?v=_MswMYk05tk) - Subdomains are seen as separate domains.
 - [URL builder](https://support.google.com/analytics/answer/1033867) - Use this tool to add custom campaign parameters to your URLs.
+- [URL slug generator](https://rillow.ai/tools/slug-generator) - Free tool that turns a page title into a short, lowercase, hyphenated URL slug.
 
 ## Accessibility
 
@@ -201,6 +202,7 @@ A helpful checklist / collection of Search Engine Optimization (SEO) tips and te
 - [SEOwl](https://www.seowl.co) - Track your keyword rankings overtime and monitor your backlinks
 - [Kwrds.ai](https://www.kwrds.ai/) - Get unlimited keyword ideas and discover People also ask questions with AI
 - [SerpScale](https://www.serpscale.com) - All-in-one SEO platform that combines keyword rank tracking, keyword research, site audits and backlink monitoring with Google Search Console and Analytics data in a single dashboard.
+- [Rillow Keyword Clustering](https://rillow.ai/tools/keyword-clustering) - Free tool that sorts up to 20 keywords into topic clusters by meaning and search intent.
 
 ### Links
 
