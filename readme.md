@@ -194,6 +194,7 @@ A helpful checklist / collection of Search Engine Optimization (SEO) tips and te
 - [llms.txt Generator](https://clicktoolsuite.com/llms-txt-generator) - Generate an llms.txt file from your sitemap so AI crawlers can read your site structure
 
 - [GEO Boost](https://geo-boost.makesall.cn) - AI Visibility & Agent Optimization Platform. Check if AI search engines (ChatGPT, Gemini, Perplexity) can find your brand with GEO/AEO scoring and actionable recommendations.
+- [Verpeak AI Bots Checker](https://verpeak.com/tools/ai-bots-checker) - Free zero-signup checker testing 42 AI search and training crawlers (`OAI-SearchBot`, `PerplexityBot`, `Claude-SearchBot`, `GPTBot`, `Googlebot`) and markdown endpoints (`/robots.txt`, `/llms.txt`, `/pricing.md`) against any live domain.
 ### Keywords
 
 - [Google Trends](https://www.google.com/trends/) - Explore Google trending search topics with Google Trends.
