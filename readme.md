@@ -233,6 +233,7 @@ A helpful checklist / collection of Search Engine Optimization (SEO) tips and te
 - [sitemap-builder](https://github.com/TryGeoSuite/sitemap-builder) - Crawl a website and emit a valid `sitemap.xml` for sites that ship without one.
 - [CiteReady](https://cite.shipbastion.com/) - Free no-signup AI search readiness (GEO) & Schema.org JSON-LD entity graph auditor checking 10 AI crawlers, `robots.txt`, and live `/llms.txt` generation.
 - [Schema Generator for Local Business](https://landing-five-dusky-44.vercel.app/schema-generator) - Free JSON-LD Schema markup generator for local businesses (LocalBusiness, Restaurant, MedicalBusiness, HairSalon, and more). No signup required.
+- [launchqa-prelaunch-check](https://github.com/davonwil3/launchqa-prelaunch-check) - Free, open-source CLI and GitHub Action that checks up to 10 pages for leftover noindex tags, broken links and wrong canonicals before launch.
 
 ### Bookmarklets
 
