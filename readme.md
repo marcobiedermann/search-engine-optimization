@@ -188,6 +188,7 @@ A helpful checklist / collection of Search Engine Optimization (SEO) tips and te
 - [Keyword Clarity](https://keywordclarity.io) - Free keyword analytics tool that allows you to visualize and group keyword metrics with tree diagrams. The tool works with data from the Google Search Console API and CSVs.
 - [SEOwl](https://www.seowl.co) - Track your keyword rankings overtime and monitor your backlinks
 - [Kwrds.ai](https://www.kwrds.ai/) - Get unlimited keyword ideas and discover People also ask questions with AI
+- [SerpScale](https://www.serpscale.com) - All-in-one SEO platform that combines keyword rank tracking, keyword research, site audits and backlink monitoring with Google Search Console and Analytics data in a single dashboard.
 
 ### Links
 
