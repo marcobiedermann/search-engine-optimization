@@ -167,6 +167,7 @@ A helpful checklist / collection of Search Engine Optimization (SEO) tips and te
 - [GEO/AEO Tracker](https://github.com/danishashko/geo-aeo-tracker) - Open-source, local-first AI visibility dashboard. Track brand mentions across ChatGPT, Perplexity, Gemini, Copilot, Google AI Overview, and Grok.
 - [MessGEO](https://messgeo.com/) - Tracks how brands appear in ChatGPT, Gemini, Copilot, Google AI Mode and AI Overviews, with daily prompt tracking, share of voice and competitor comparison.
 - [Vaneform](https://vaneform.com/) - Website traffic estimator, traffic sources, top countries, search visibility, and Bulk Traffic API with 100 free monthly credits.
+- [TagZ](https://tagz.site/) - Checks whether a site's GA4, Google Tag Manager, Google Ads and Meta Pixel tags fire, before and after the cookie banner.
 
 ### Optimization
 
