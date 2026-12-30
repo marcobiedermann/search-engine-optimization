@@ -194,6 +194,7 @@ A helpful checklist / collection of Search Engine Optimization (SEO) tips and te
 - [llms.txt Generator](https://clicktoolsuite.com/llms-txt-generator) - Generate an llms.txt file from your sitemap so AI crawlers can read your site structure
 
 - [GEO Boost](https://geo-boost.makesall.cn) - AI Visibility & Agent Optimization Platform. Check if AI search engines (ChatGPT, Gemini, Perplexity) can find your brand with GEO/AEO scoring and actionable recommendations.
+- [Agents Can Buy](https://agentscanbuy.com/) - Checks whether AI agents can read an online shop and start an order. It covers robots.txt rules, product data, llms.txt, UCP, ACP and WebMCP, and gives steps to fix each gap.
 ### Keywords
 
 - [Google Trends](https://www.google.com/trends/) - Explore Google trending search topics with Google Trends.
