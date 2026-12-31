@@ -224,6 +224,7 @@ A helpful checklist / collection of Search Engine Optimization (SEO) tips and te
 - [Structured Data Testing Tool](https://developers.google.com/structured-data/testing-tool/) - Paste in your rich snippets or url to test it.
 - [Twitter card validator](https://cards-dev.twitter.com/validator) - Enter the URL of the page with the meta tags to validate.
 - [Schema Markup Generator](https://toolcascade.com/tools/schema-markup-generator) - Generate JSON-LD structured data for common schema types; runs entirely in the browser, no signup.
+- [Lukas Labs AI Shopping GEO Playground](https://lukaslabs.top/playground?tab=geo) - Free zero-signup browser auditor for RFC 9309 AI crawler `robots.txt` precedence (OAI-SearchBot, ChatGPT-User, PerplexityBot), `/.well-known/ucp`, `/llms.txt`, and Schema.org `Product` JSON-LD price/stock drift.
 
 ### Command Line Tools
 
