@@ -192,6 +192,7 @@ A helpful checklist / collection of Search Engine Optimization (SEO) tips and te
 - [SEOCheck-AI](https://seocheck-ai.com/free-seo-check) - Fast online SEO analyzer inspecting Core Web Vitals, security HTTP headers, AI crawler accessibility in robots.txt, and structured data schemas with zero signup required.
 - [SEOAudit](https://seoaudit.com.ua/) - Comprehensive technical SEO audit platform for in-depth website crawling, internal link equity analysis, and search indexation diagnostics. 
 - [llms.txt Generator](https://clicktoolsuite.com/llms-txt-generator) - Generate an llms.txt file from your sitemap so AI crawlers can read your site structure
+- [Robots.txt Tester for AI Crawlers](https://jarbaslabs.dev/robots-txt-tester/) - Paste a robots.txt and a URL to see whether GPTBot, ClaudeBot, Google-Extended, PerplexityBot and other crawlers are allowed or blocked, and which line decided, using RFC 9309 matching in the browser.
 
 - [GEO Boost](https://geo-boost.makesall.cn) - AI Visibility & Agent Optimization Platform. Check if AI search engines (ChatGPT, Gemini, Perplexity) can find your brand with GEO/AEO scoring and actionable recommendations.
 ### Keywords
